@@ -1,0 +1,17 @@
+{
+    "python.defaultInterpreterPath": "/home/ezhong/LandD/public-holiday-mcp/client/.venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "python.pythonPath": "/home/ezhong/LandD/public-holiday-mcp/client/.venv/bin/python",
+    "python.analysis.extraPaths": [
+        "/home/ezhong/LandD/public-holiday-mcp/client/.venv/lib/python3.12/site-packages"
+    ]
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#142447",
+        "activityBar.foreground": "#FFFFFF",
+        "activityBarBadge.background": "#FF5722",
+        "activityBarBadge.foreground": "#FFFFFF",
+        "titleBar.activeBackground": "#142447",
+        "titleBar.activeForeground": "#FFFFFF",
+
+    }
+}
